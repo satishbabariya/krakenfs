@@ -38,7 +38,7 @@ KrakenFS consists of three main components:
 
 ### Prerequisites
 - Docker and Docker Compose
-- Go 1.21+ (for development)
+- Go 1.26+ (for development)
 
 ### Running with Docker Compose
 
